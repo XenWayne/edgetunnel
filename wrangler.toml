@@ -5,4 +5,4 @@ keep_vars = true
 
 [[kv_namespaces]]
 binding = "KV"			#KV绑定名默认不可修改
-id = "access"				#KV数据库id
+id = "560511a1ecd9457ab60e734a30aae91c"				#KV数据库id
